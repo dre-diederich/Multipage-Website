@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Colorado</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .hero {
+            background-image: url(images/lakeCrystal-.jpg);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+        }
+
+        .hero div {
+            position: relative;
+            z-index: 1;
+            padding: 1rem;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+        }
+
+        aside section{
+            position: absolute;
+        }
+
+        nav ul{
+            position: absolute;
+        }
+
+        hr {
+            position: absolute;
+        }
+        footer div h3 ul{
+            position: absolute;
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-evenly;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img class="logo" src="/images/Colorado_logo.webp" alt="logo">
+        
+    </header>
+    
+    <nav>
+        <button class="hamburger" aria-label="Toggle navigation menu">☰</button>
+        <ul class="nav-links">
+            <li class="nav-link"><a href="index.html">Home</a></li>
+            <li class="nav-link"><a href="capital.html">Capital City</a></li>
+            <li class="nav-link"><a href="city1.html">Breckenridge</a></li>
+            <li class="nav-link"><a href="city2.html">Colorado Springs</a></li>
+            <li class="nav-link"><a target="_blank" href="contact.html">Contact Us</a></li>
+            <button class="close-menu" aria-label="Close navigation menu">x</button>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <main>
+            <section class="hero">
+                <div>
+                    <h2>Discover Colorado</h2>
+                    <p>Explore the breathtaking mountains, vibrant cities, and outdoor adventures that Colorado has to offer.</p>
+
+                </div>
+            </section>
+            <article class="info">
+                <h1>Introduction </h1>
+                <h3></h3>
+                <p>Colorado offers a mix of natural beauty, adventure, and culture. Explore Rocky Mountain National Park's breathtaking peaks, ski world-class resorts like Aspen and Breckenridge, or hike and bike scenic trails. Denver's vibrant arts scene features the Denver Art Museum and Botanic Gardens. Whether for outdoor thrills or urban charm, Colorado has something for everyone.</p>
+                <span> </span><br>
+            </article>
+        </main>
+        <aside>
+            <h2>Points of Interest</h2>
+            <a href="https://www.breckenridge.com/" class="article-link">
+                <p>Breckenridge Ski Resort</p>
+                <img class="poi" src="images/breck.png" alt="Breck Resort">
+                <br><span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+            </a>
+            <a href="https://www.breckenridge.com/explore-the-resort/activities-and-events/summer-activities/epic-discovery.aspx" class="article-link">
+                <p>Epic Discovery: Summer Activities & Operations</p>
+                <img class="poi" src="images/summer-activities.jpg" alt="Summer Activities">
+                <br><span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+            </a>
+            <a href="https://www.breckenridge.com/the-mountain/about-the-mountain/mountain-info.aspx#/MountainStats" class="article-link">
+                <p>BreckConnect Gondola</p>
+                <img class="poi" src="images/gondola.jpg" alt="Gondola">
+                <br><span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+            </a>
+        </aside>
+    </section>
+    
+    <footer>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            
+            <ol>
+                <li class="nav-link"><a href="index.html">Home</a></li>
+                <li class="nav-link"><a href="capital.html">Capital City</a></li>
+                <li class="nav-link"><a href="city1.html">Breckenridge</a></li>
+                <li class="nav-link"><a href="city2.html">Colorado Springs</a></li>
+                <li class="nav-link"><a target="_blank" href="contact.html">Contact Us</a></li>
+            </ol>
+        </div>
+        <div class="footer-links">
+            <h3>Sources</h3>
+            <ol>
+                <li><cite><a href="https://www.jessleephotos.com/gallery/photograph-guide-colorado/">Jess Lee Photography</a></cite></li>
+                <li><cite><a href="https://en.wikipedia.org/wiki/Colorado">Wikipedia</a></cite></li>
+                <li><cite><a href="https://data.census.gov/profile/Denver_city%2C_Colorado?g=1600000US0820000&utm_source=chatgpt.com"> U.S. Data Census</a></cite></li>
+                <li><cite><a href="https://www.entrepreneur.com/business-news/home-prices-are-falling-the-most-in-these-us-cities-report/481192">Denver, Colorado Image</a></cite></li>
+                <li><cite><a href="https://denverinfill.com/2013/12/world-premiere-a-day-in-denver.html">Denver Photo Source</a></cite></li>
+            </ol>
+        </div>
+    </footer>
+    <script>
+        // Hamburger menu functionality
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        const closeMenu = document.querySelector('.close-menu');
+        
+        // Open menu when hamburger is clicked
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.add('active');
+        });
+        
+        // Close menu when X button is clicked
+        closeMenu.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', (event) => {
+            if (!navLinks.contains(event.target) && !hamburger.contains(event.target) && navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+            }
+        });
+        
+        // Close menu when window is resized to desktop size
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768 && navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

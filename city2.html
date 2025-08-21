@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorado Springs</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-container {
+            position: relative;
+            width: 100%;
+            height: 60vh;
+            overflow: hidden;
+
+        }
+        
+        .hero-slide {
+            object-fit: cover;
+            background-position: center;
+            width: 100%;
+            height: 100%;
+            display: none;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            position: relative;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .hero-slide.active {
+            display: block;
+        }
+
+        .hero-buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        .hero-buttons button {
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            cursor: pointer;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+
+        .hero-buttons button:hover {
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+
+        .hero {
+            background-image: url(images/);
+            background-size: cover;
+            background-position: center;
+            height: 40vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+        }
+
+        .hero div {
+            position: relative;
+            z-index: 1;
+            padding: 1rem;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Adding styles for the special character float */
+        .heading-with-icon {
+            position: relative;
+            padding-left: 40px;
+            clear: both;
+            margin: 20px 0;
+        }
+
+        .icon-float {
+            float: left;
+            font-size: 24px;
+            color: #002868;
+            margin-right: 10px;
+            background-color: #f0f0f0;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Clear float after each section */
+        .info-section {
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        /* Style for the table */
+        .income-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        .income-table th, .income-table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        .income-table th {
+            background-color: #002868;
+            color: white;
+        }
+
+        .income-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* Style for the intro section */
+        .intro {
+            padding: 20px;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .intro h1 {
+            margin-bottom: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .hero-container {
+                height: 30vh;
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>Colorado Springs, CO</h1>
+    </header>
+    
+    <nav>
+        <button class="hamburger" aria-label="Toggle navigation menu">☰</button>
+        <ul class="nav-links">
+            <li class="nav-link"><a href="index.html">Home</a></li>
+            <li class="nav-link"><a href="capital.html">Capital City</a></li>
+            <li class="nav-link"><a href="city1.html">Breckenridge</a></li>
+            <li class="nav-link"><a href="city2.html">Colorado Springs</a></li>
+            <li class="nav-link"><a target="_blank" href="contact.html">Contact Us</a></li>
+            <button class="close-menu" aria-label="Close navigation menu">x</button>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <main>
+            <div class="hero-container">
+                <img class="hero-slide active" src="images/colorado-springs-air-balloon.jpeg" alt="Breckenridge background">
+                <img class="hero-slide" src="images/colorado-springs1.jpg" alt="Ski Resort">
+                <img class="hero-slide" src="images/olympic_city.webp" alt="Ski Resort">
+                <img class="hero-slide" src="images/Pikes_Peak_Cog_Railway_Summer_Summit_24-1920x1080-1716827513.webp" alt="Downtown">
+
+                <div class="hero-buttons">
+                    <button id="prevBtn">&#10094;</button>
+                    <button id="nextBtn">&#10095;</button>
+                </div>
+            </div>
+            
+            <article class="info">
+                <section class="info-section">
+                    <div class="icon-float">👥</div>
+                    <h2 class="heading-with-icon">Population</h2>
+                    <p>Colorado Springs has a population of approximately 488,664 residents as of 2023, making it the second-largest city in Colorado behind Denver. The greater metropolitan area, including El Paso County, contains over 750,000 people.</p>
+                </section>
+
+                <div class="info-section">
+                    <div class="icon-float">📜</div>
+                    <h2 class="heading-with-icon">History</h2>
+                    <p>Colorado Springs was incorporated as a city on June 19, 1886. However, it was originally founded in 1871 by General William Jackson Palmer as a resort town adjacent to his Denver and Rio Grande Railroad.</p>
+                </div>
+                
+                <div class="info-section">
+                    <div class="icon-float">🏙️</div>
+                    <h2 class="heading-with-icon">Region</h2>
+                    <p>Colorado Springs is located in El Paso County in central Colorado, approximately 70 miles south of Denver. The city sits at the eastern foot of the Rocky Mountains near Pikes Peak at an elevation of 6,035 feet, with the Front Range providing a dramatic backdrop to the west.</p>
+                </div>
+                
+                <div class="info-section">
+                    <div class="icon-float">🏛️</div>
+                    <h2 class="heading-with-icon">Classification</h2>
+                    <p>Colorado Springs is officially classified as a home rule city under Colorado law. It is the county seat of El Paso County and functions as a major urban center with its own independent municipal government, serving as a regional hub for military installations, tourism, and technology sectors.</p>
+                </div>
+                
+                <hr>
+                <table class="income-table">
+                    <thead>
+                        <tr>
+                            <th>Location</th>
+                            <th>Median Household Income (2023)</th>
+                            <th>Population</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Colorado Springs</td>
+                            <td>$83,198</td>
+                            <td>488,664</td>
+                        </tr>
+                        <tr>
+                            <td>Colorado</td>
+                            <td>$92,911</td>
+                            <td>5,957,493</td>
+                        </tr>
+                        <tr>
+                            <td>United States</td>
+                            <td>$80,610</td>
+                            <td>334,914,895</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+        </main>
+        <aside>
+            <h2>Points of Interest</h2>
+            <a href="https://gardenofgods.com/" class="article-link">
+                <p>Garden of the Gods</p>
+                <img class="poi" src="images/garden-of-the-gods.jpg" alt="Garden of the Gods">
+                <br><span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+
+            </a>
+            <a href="https://rainbowryders.com/locations/colorado-springs/" class="article-link">
+                <p>Hot Air Balloon Rides In Colorado Springs</p>
+                <img class="poi" src="images/hot-air-balloon.jpeg" alt="Hot Air Balloon">
+                <br><span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+            </a>
+            <a href="https://www.cmzoo.org/" class="article-link">
+                <p>Cheyenne Mountain Zoo</p>
+                <img class="poi" src="images/zoo.jpg" alt="Cheyenne Mountain Zoo">
+                <br><span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star"></span>
+            </a>
+        </aside>
+    </div>
+    
+    <footer>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <hr>
+            <ul>
+                <li class="nav-link"><a href="index.html">Home</a></li>
+                <li class="nav-link"><a href="capital.html">Capital City</a></li>
+                <li class="nav-link"><a href="city1.html">Breckenridge</a></li>
+                <li class="nav-link"><a href="city2.html">Colorado Springs</a></li>
+                <li class="nav-link"><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-links">
+            <h3>Sources</h3>
+            <hr>
+            <ul>
+                <li><cite><a href="https://www.jessleephotos.com/gallery/photograph-guide-colorado/">Jess Lee Photography</a></cite></li>
+                <li><cite><a href="https://en.wikipedia.org/wiki/Colorado">Wikipedia</a></cite></li>
+                <li><cite><a href="https://data.census.gov/profile/Denver_city%2C_Colorado?g=1600000US0820000&utm_source=chatgpt.com"> U.S. Data Census</a></cite></li>
+                <li><cite><a href="https://www.entrepreneur.com/business-news/home-prices-are-falling-the-most-in-these-us-cities-report/481192">Denver, Colorado Image</a></cite></li>
+                <li><cite><a href="https://denverinfill.com/2013/12/world-premiere-a-day-in-denver.html">Denver Photo Source</a></cite></li>
+            </ul>
+        </div>
+    </footer>
+    <script>
+        // Hamburger menu functionality
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        const closeMenu = document.querySelector('.close-menu');
+        
+        // Open menu when hamburger is clicked
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.add('active');
+        });
+        
+        // Close menu when X button is clicked
+        closeMenu.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', (event) => {
+            if (!navLinks.contains(event.target) && !hamburger.contains(event.target) && navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+            }
+        });
+        
+        // Close menu when window is resized to desktop size
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768 && navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+            }
+        });
+
+        // Hero Image Slider
+        const slides = document.querySelectorAll(".hero-slide");
+        let currentIndex = 0;
+        let interval = setInterval(showNextSlide, 5000);
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+            slide.classList.remove("active");
+            if (i === index) slide.classList.add("active");
+            });
+        }
+
+        function showNextSlide() {
+            currentIndex = (currentIndex + 1) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        function showPrevSlide() {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            showSlide(currentIndex);
+        }
+
+        document.getElementById('nextBtn').addEventListener("click", ()=> {
+            clearInterval(interval);
+            showNextSlide();
+            interval = setInterval(showNextSlide, 5000)
+        });
+
+        document.getElementById("prevBtn").addEventListener("click", () => {
+            clearInterval(interval);
+            showPrevSlide();
+            interval = setInterval(showNextSlide, 5000)
+        })
+
+
+    </script>
+</body>
+</html>

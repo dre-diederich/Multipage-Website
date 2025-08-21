@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Colorado Adventures</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        nav {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            padding: 1rem;
+            background-color: rgba(240, 248, 255, 0.9);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+        }
+
+        .nav-link {
+            position: relative;
+            text-decoration: none;
+            color: #121212;
+            transition: color 0.3s;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #BF0A30;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 60px;
+        }
+
+        .nav-links li {
+            margin: 0 0.75rem;
+        }
+
+        .nav-links a {
+            color: #121212;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            font-weight: 400;
+            font-size: large;
+        }
+
+        .nav-links a:hover {
+            color: #121212;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: #002868;
+            position: absolute;
+            right: 1rem;
+            top: 1rem;
+        }
+
+        aside {
+            width: 500px;
+            align-items: center;
+            margin: 20px auto;
+            text-align: center;
+            position: relative;
+            top: 100px;
+            height: 60vh;
+            right: 80px;
+            padding: 20px;
+            margin-right: 5px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+        }
+
+        aside h2 p {
+            border-bottom: 1px solid #eaeaea;
+            position: relative;
+            top: 60px;
+        }
+
+        
+        .poi {
+            position: relative;
+            width: 250px;
+            margin-top: 10px;
+            
+        }
+
+        .container {
+            display: flex;
+            gap:30px;
+            justify-content: space-between;
+            
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 1200px;
+        }
+
+        #form {
+            background-color: white;
+            width: 500px;
+            padding: 2rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: #333;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea, input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .confirm-email {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .google-maps {
+            align-items: center;
+        }
+        .map {
+            position: relative;
+            
+            width: 400px;
+            align-items: center;
+
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<nav>
+    <ul class="nav-links">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="capital.html">Capital City</a></li>
+        <li><a class="nav-link" href="city1.html">Breckenridge</a></li>
+        <li><a class="nav-link" href="city2.html">Colorado Springs</a></li>
+        <li><a class="nav-link" href="contact.html">Contact Us</a></li>
+    </ul>
+</nav>
+
+<section>
+    <div class="container">
+        <main>
+            <form action="" id="form" method="post" class="contact-form form" onsubmit="validateForm()">
+                <div class="name-row">
+                    <div>
+                        <label for="first-name">First Name:</label>
+                        <input type="text" id="first-name" name="first_name" required>
+                    </div>
+                    <div>
+                        <label for="last-name">Last Name:</label>
+                        <input type="text" id="last-name" name="last_name" required>
+                    </div>
+                </div>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="confirm-email">Confirm Email:</label>
+                <input type="email" class="confirm-email" id="confirm-email" name="confirm-email" required>
+                
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button id="submit" type="submit">Submit</button>
+            </form>     
+        </main>
+        <aside>
+            <h2>Find Locations Near You</h2>
+            <a href="https://www.google.com/maps/place/Denver,+CO/@39.7643061,-105.1844002,10z/data=!3m1!4b1!4m6!3m5!1s0x876b80aa231f17cf:0x118ef4f8278a36d6!8m2!3d39.7392358!4d-104.990251!16zL20vMDJjbDE?entry=ttu&g_ep=EgoyMDI1MDQwNy4wIKXMDSoASAFQAw%3D%3D" class="article-link">
+                <p>Find local businesses, view maps and get driving directions in Google Maps.</p>
+                
+                <br><span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+            </a>
+            <div class="google-maps">
+                <img class="map" src="images/google-maps.png" alt="Google maps">
+            </div>
+        </aside>
+    </div>   
+</section>
+    
+
+
+<footer>
+    <p>&copy; 2025 Colorado Adventures. All rights reserved.</p>
+</footer>
+
+<script src="validate.js"></script>
+
+</body>
+</html>
